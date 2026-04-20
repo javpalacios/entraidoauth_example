@@ -1,0 +1,20 @@
+# =============================================================
+# Docker Compose — Entra ID OAuth2 PoC
+# =============================================================
+# Usage:
+#   docker compose up --build
+#
+# The API will be available at http://localhost:1212
+# =============================================================
+
+services:
+  api:
+    build: .
+    ports:
+      - "1212:1212"
+    env_file:
+      - .env
+    # Optional: mount source for live reload during development
+    # volumes:
+    #   - .:/app
+    # command: uvicorn main:app --host 0.0.0.0 --port 8000 --reload

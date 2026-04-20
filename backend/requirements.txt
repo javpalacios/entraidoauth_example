@@ -1,0 +1,15 @@
+# =============================================================
+# Backend Dependencies
+# =============================================================
+# fastapi          — Web framework for building the API
+# uvicorn          — ASGI server to run FastAPI
+# python-jose      — JWT decoding & validation (with cryptography backend)
+# pydantic-settings— Typed settings management from .env files
+# httpx            — Async HTTP client (to fetch Entra ID JWKS keys)
+# =============================================================
+
+fastapi==0.115.12
+uvicorn==0.34.2
+python-jose[cryptography]==3.4.0
+pydantic-settings==2.9.1
+httpx==0.28.1
