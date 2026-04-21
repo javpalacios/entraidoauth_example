@@ -1,4 +1,4 @@
-# Entra ID OAuth2 PKCE Full-Stack Demo
+# Flutter + FastAPI + Azure Entra ID (OAuth2 PKCE) Full-Stack Demo
 
 This application is a complete technical Proof-of-Concept demonstrating how to integrate Microsoft Entra ID (Azure AD) using the **OAuth2 Authorization Code Flow with PKCE**. It features a modern Flutter cross-platform frontend and a fully integrated Python FastAPI backend.
 
